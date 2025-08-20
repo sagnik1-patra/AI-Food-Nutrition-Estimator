@@ -1,0 +1,20 @@
+project: "AI Food Nutrition Estimator \u2014 Food101 Nutrition Artifacts"
+inputs:
+  csv_path: C:\Users\sagni\Downloads\AI Food Nutrition Estimator\archive\nutrition.csv
+artifacts:
+  pkl: C:\Users\sagni\Downloads\AI Food Nutrition Estimator\food101_nutrition.pkl
+  h5: C:\Users\sagni\Downloads\AI Food Nutrition Estimator\food101_nutrition.h5
+  yaml: C:\Users\sagni\Downloads\AI Food Nutrition Estimator\food101_nutrition.yaml
+  json: C:\Users\sagni\Downloads\AI Food Nutrition Estimator\food101_nutrition.json
+schema:
+  class_column: food_class
+  nutrient_columns:
+  - calories_kcal
+  - protein_g
+  - carbs_g
+  - fat_g
+  - fiber_g
+  - sugar_g
+  - sodium_mg
+notes: Values are per-class means after basic cleaning. You can swap to median in
+  build_class_table().

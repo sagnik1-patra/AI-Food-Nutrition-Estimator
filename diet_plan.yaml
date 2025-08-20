@@ -1,0 +1,70 @@
+plan_rows:
+- meal: Breakfast
+  food_class: seaweed salad
+  servings: 5.0
+  calories_kcal: 500.0
+  fiber_g: 31.0
+  protein_g: 20.0
+  carbs_g: 80.0
+  fat_g: 15.0
+- meal: Lunch
+  food_class: seaweed salad
+  servings: 7.0
+  calories_kcal: 700.0
+  fiber_g: 43.4
+  protein_g: 28.0
+  carbs_g: 112.0
+  fat_g: 21.0
+- meal: Snack
+  food_class: seaweed salad
+  servings: 2.0
+  calories_kcal: 200.0
+  fiber_g: 12.4
+  protein_g: 8.0
+  carbs_g: 32.0
+  fat_g: 6.0
+- meal: Dinner
+  food_class: seaweed salad
+  servings: 6.0
+  calories_kcal: 600.0
+  fiber_g: 37.2
+  protein_g: 24.0
+  carbs_g: 96.0
+  fat_g: 18.0
+per_meal:
+- meal: Breakfast
+  calories_kcal: 500.0
+  fiber_g: 31.0
+  protein_g: 20.0
+  carbs_g: 80.0
+  fat_g: 15.0
+- meal: Dinner
+  calories_kcal: 600.0
+  fiber_g: 37.2
+  protein_g: 24.0
+  carbs_g: 96.0
+  fat_g: 18.0
+- meal: Lunch
+  calories_kcal: 700.0
+  fiber_g: 43.4
+  protein_g: 28.0
+  carbs_g: 112.0
+  fat_g: 21.0
+- meal: Snack
+  calories_kcal: 200.0
+  fiber_g: 12.4
+  protein_g: 8.0
+  carbs_g: 32.0
+  fat_g: 6.0
+totals:
+  calories_kcal: 2000.0
+  fiber_g: 124.0
+  protein_g: 80.0
+  carbs_g: 320.0
+  fat_g: 60.0
+targets:
+  daily_kcal: 2000
+  fiber_g: 30
+  protein_g: 75
+tips:
+- "Plan meets targets reasonably well. \U0001F44D"
