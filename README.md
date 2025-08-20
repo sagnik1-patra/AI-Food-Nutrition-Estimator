@@ -70,7 +70,7 @@ Heatmap.png – Classes × Nutrients (0–1 normalized per nutrient)
 
 Result preview
 
-The heatmap is column‑normalized so kcal / g / mg columns are comparable visually.
+![Confusion Matrix Heatmap](Heatmap.png)
 
 3) Prediction, diet chart, fiber table, and plan
 
